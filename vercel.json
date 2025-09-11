@@ -1,7 +1,7 @@
 {
   "functions": {
     "*.php": {
-      "runtime": "now-php@10.0.0" // 正确！带有版本号
+      "runtime": "now-php@10.0.0" 
     }
   },
   "routes": [
@@ -11,6 +11,7 @@
     }
   ]
 }
+
 
 
 
