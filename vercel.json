@@ -6,11 +6,11 @@
   },
   "routes": [
     {
-      "src": "/(.*)",
+      "src": "/(.*\.php)$",
       "dest": "/api/$1"
     },
     {
-      "src": "/",
+      "src": "/(.*)",
       "dest": "/api/index.php"
     }
   ]
