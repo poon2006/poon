@@ -20,7 +20,7 @@
 <body>
     <div class="image-1">
         <a href="login.php">
-        <img src="https://raw.githubusercontent.com/poon2006/hello/1641d2e177c3908140df320505aa051ed09e89b9/%E4%B8%8B%E8%BD%BD%20(2)%20(1)-Photoroom.png" alt="示例图片">
+        <img src="logo.png" alt="示例图片">
     </a>
     </div>
 
@@ -28,4 +28,5 @@
         <p>© 2023 纯CSS图片位置调整示例</p>
     </footer>
 </body>
+
 </html>
