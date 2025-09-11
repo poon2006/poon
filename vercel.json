@@ -1,12 +1,12 @@
 {
   "functions": {
-    "/*.php": {
+    "*.php": {
       "runtime": "@vercel/php@0.6.0"
     }
   },
   "routes": [
     {
-      "src": "/(.*/.php)",
+      "src": "/(.*\\.php)",
       "dest": "/$1"
     },
     {
@@ -15,4 +15,3 @@
     }
   ]
 }
-
